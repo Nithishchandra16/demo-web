@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Giftfy Gallery – Demo</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="brand-name"><a href="index.html">Giftfy Gallery – Demo</a></div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Back to Home</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section>
+            <div class="section-title">
+                <h2>Secure Checkout</h2>
+                <p>Complete your information to place a demo order</p>
+            </div>
+
+            <div class="checkout-disclaimer">
+                <p><i class="fas fa-info-circle"></i> <strong>Demo Checkout:</strong> This is for preview purposes only.
+                    No real orders will be placed, and no payments will be processed.</p>
+            </div>
+
+            <div class="checkout-container">
+                <div class="checkout-form">
+                    <h3>Shipping Details</h3>
+                    <form id="checkout-form" style="margin-top: 20px;">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+91 9876543210" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Full Address</label>
+                            <textarea id="address" rows="4" placeholder="House No, Street, City, State, PIN"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Place Order
+                            (Demo Only)</button>
+                    </form>
+                </div>
+
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+                    <div id="summary-items" style="margin-top: 20px;">
+                        <!-- Items via JS -->
+                    </div>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <span id="summary-total">₹0</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Giftfy Gallery – Demo Website</p>
+            <div class="footer-disclaimer">
+                <p>This is a <span class="disclaimer-bold">demo website</span> created for preview purposes only.</p>
+                <p>"Demo only – Not a live business website"</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Checkout specific logic
+        document.addEventListener('DOMContentLoaded', () => {
+            const checkoutForm = document.getElementById('checkout-form');
+            if (checkoutForm) {
+                checkoutForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    alert('Order placed successfully! (Demo Only)\n\nThank you for exploring the Giftfy Gallery demo.');
+                    localStorage.removeItem('giftfy_cart');
+                    window.location.href = 'index.html';
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

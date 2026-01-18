@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftfy Gallery – Demo | Turn Your Memories Into Beautiful Gifts</title>
+    <meta name="description"
+        content="Personalized frames, digital art & custom gifts for every special moment. Demo website for preview purposes only.">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Animation Classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="brand-name">Giftfy Gallery – Demo</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" class="nav-link">Home</a></li>
+                    <li><a href="#gifts" class="nav-link">Gifts</a></li>
+                    <li><a href="#custom-art" class="nav-link">Custom Art</a></li>
+                    <li><a href="#how-to-order" class="nav-link">How to Order</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="cart-icon-wrapper" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Turn Your Memories Into Beautiful Gifts</h1>
+                <p>Personalized frames, digital art & custom gifts for every special moment. We handle every detail to
+                    make your gifting experience emotional and unique.</p>
+                <div class="hero-btns">
+                    <div style="display: inline-block;">
+                        <a href="#gifts" class="btn btn-primary">View Gift Collections</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Gift Categories -->
+        <section id="gifts">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Featured Gift Categories</h2>
+                    <p>Handcrafted with love and attention to detail</p>
+                </div>
+                <div class="category-grid">
+                    <div class="card">
+                        <img src="mosaic_frame_placeholder_1768765869739.png" alt="Personalized Mosaic Frame"
+                            class="card-img">
+                        <div class="card-content">
+                            <h3>Personalized Mosaic Frames</h3>
+                            <p>Hundreds of tiny memories forming one beautiful masterpiece.</p>
+                            <span class="price-label">₹2,499 (Demo Price)</span>
+                            <div style="display: flex; gap: 10px; justify-content: center;">
+                                <button class="btn btn-secondary add-to-cart" data-id="1" data-name="Mosaic Frame"
+                                    data-price="2499" data-img="mosaic_frame_placeholder_1768765869739.png">Add to
+                                    Cart</button>
+                                <button class="btn btn-primary buy-now" data-id="1" data-name="Mosaic Frame"
+                                    data-price="2499" data-img="mosaic_frame_placeholder_1768765869739.png">Buy
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="digital_portrait_placeholder_1768765887068.png" alt="Digital Portrait Illustration"
+                            class="card-img">
+                        <div class="card-content">
+                            <h3>Digital Portrait Illustrations</h3>
+                            <p>Artistic digital characters and portraits from your favorite photos.</p>
+                            <span class="price-label">₹1,299 (Demo Price)</span>
+                            <div style="display: flex; gap: 10px; justify-content: center;">
+                                <button class="btn btn-secondary add-to-cart" data-id="2" data-name="Digital Portrait"
+                                    data-price="1299" data-img="digital_portrait_placeholder_1768765887068.png">Add to
+                                    Cart</button>
+                                <button class="btn btn-primary buy-now" data-id="2" data-name="Digital Portrait"
+                                    data-price="1299" data-img="digital_portrait_placeholder_1768765887068.png">Buy
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="miniature_model_placeholder_1768765904986.png"
+                            alt="Miniature Models & Custom Gift Boxes" class="card-img">
+                        <div class="card-content">
+                            <h3>Miniature Models & Box Gifts</h3>
+                            <p>Intricate miniature setups and curated custom gift boxes for any occasion.</p>
+                            <span class="price-label">₹3,999 (Demo Price)</span>
+                            <div style="display: flex; gap: 10px; justify-content: center;">
+                                <button class="btn btn-secondary add-to-cart" data-id="3" data-name="Miniature Model"
+                                    data-price="3999" data-img="miniature_model_placeholder_1768765904986.png">Add to
+                                    Cart</button>
+                                <button class="btn btn-primary buy-now" data-id="3" data-name="Miniature Model"
+                                    data-price="3999" data-img="miniature_model_placeholder_1768765904986.png">Buy
+                                    Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Custom Art Page Showcase -->
+        <section id="custom-art" style="background-color: var(--white);">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Custom Digital Art</h2>
+                    <p>Transforming your photos into creative digital artwork</p>
+                </div>
+                <div class="category-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div class="card">
+                        <div class="card-content" style="text-align: left;">
+                            <h3>Digital Cartoon Portraits</h3>
+                            <p>Playful and vibrant cartoon styles for social media or prints.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content" style="text-align: left;">
+                            <h3>Artistic Illustrations</h3>
+                            <p>Sketchy, watercolor, or oil-painting digital textures.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content" style="text-align: left;">
+                            <h3>Creative Corporate Art</h3>
+                            <p>Custom stylized artwork for offices and corporate gifting.</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <p style="margin-bottom: 20px; font-weight: 600; color: var(--accent-gold);">Custom Art Starting
+                        from ₹999 (Demo Price)</p>
+                    <button class="btn btn-primary add-to-cart" data-id="4" data-name="Custom Art Portrait"
+                        data-price="999" data-img="digital_portrait_placeholder_1768765887068.png">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section id="how-to-order">
+            <div class="container">
+                <div class="section-title">
+                    <h2>How It Works</h2>
+                    <p>Three simple steps to your personalized gift</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <i class="fas fa-camera-retro"></i>
+                        <h3>1. Share Your Photo</h3>
+                        <p>Send us your favorite high-quality photo via WhatsApp or DM.</p>
+                    </div>
+                    <div class="step-item">
+                        <i class="fas fa-palette"></i>
+                        <h3>2. Choose Gift Style</h3>
+                        <p>Pick a category and style that matches your vision.</p>
+                    </div>
+                    <div class="step-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h3>3. We Customize & Deliver</h3>
+                        <p>We create your art, get your approval, and ship it to you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Before & After Showcase -->
+        <section>
+            <div class="container">
+                <div class="section-title">
+                    <h2>Before & After</h2>
+                    <p>"From your memory to a masterpiece"</p>
+                </div>
+                <div class="showcase-grid">
+                    <div>
+                        <img src="digital_portrait_placeholder_1768765887068.png" alt="Raw Photo" class="showcase-img"
+                            style="filter: grayscale(1);">
+                        <p style="text-align: center; margin-top: 10px; color: var(--text-muted);">Raw Memory</p>
+                    </div>
+                    <div>
+                        <img src="digital_portrait_placeholder_1768765887068.png" alt="Final Gift" class="showcase-img">
+                        <p style="text-align: center; margin-top: 10px; color: var(--text-muted); font-weight: 600;">
+                            Final Masterpiece</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section style="background-color: #fdf2f2;">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Us</h2>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fas fa-heart"></i>
+                        <h3>100% Custom Made</h3>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-print"></i>
+                        <h3>High Quality Prints</h3>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <h3>Trusted by Customers</h3>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-truck"></i>
+                        <h3>Pan-India Shipping</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section>
+            <div class="container">
+                <div class="section-title">
+                    <h2>What Our Customers Say</h2>
+                </div>
+                <div class="category-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                    <div class="card" style="border: 1px solid #eee; box-shadow: none;">
+                        <div class="card-content">
+                            <p>"Amazing quality and fast delivery! My parents loved the mosaic frame."</p>
+                            <p style="font-weight: 600; margin-top: 10px;">- Rahul S.</p>
+                        </div>
+                    </div>
+                    <div class="card" style="border: 1px solid #eee; box-shadow: none;">
+                        <div class="card-content">
+                            <p>"Perfect gift for my anniversary. The digital art looked exactly like us!"</p>
+                            <p style="font-weight: 600; margin-top: 10px;">- Priya M.</p>
+                        </div>
+                    </div>
+                    <div class="card" style="border: 1px solid #eee; box-shadow: none;">
+                        <div class="card-content">
+                            <p>"Loved the customization and detailing in the miniature model. Highly recommended."</p>
+                            <p style="font-weight: 600; margin-top: 10px;">- Ankit K.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2>For custom orders, contact us directly</h2>
+                <div style="margin-top: 30px;">
+                    <p>Have questions? Reach out via email or social media.</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Giftfy Gallery – Demo Website</p>
+            <div class="footer-disclaimer">
+                <p>This is a <span class="disclaimer-bold">demo website</span> created for preview purposes only.</p>
+                <p>"Demo only – Not a live business website"</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <span class="close-cart" id="close-cart"><i class="fas fa-times"></i></span>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items added via JS -->
+            <p style="text-align: center; color: var(--text-muted); padding-top: 50px;">Your cart is empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary" style="display: block; text-align: center;">Checkout
+                (Demo)</a>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
